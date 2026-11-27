@@ -1,0 +1,16 @@
+{
+  "name": "obst-rallye",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ein sonniges Arcade-Rennspiel von Mario & Aik",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test engine.test.mjs",
+    "check": "npm test && npm run build && node check.mjs",
+    "preview": "python3 preview.py"
+  }
+}
