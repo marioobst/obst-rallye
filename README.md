@@ -6,6 +6,10 @@
 - [Spieleübersicht auf obst.party](https://obst.party/)
 - [Quellen und Entstehung](https://obst-rallye.marioobst.workers.dev/quellen)
 
+![Obst-Rallye im Spiel](docs/screenshot-desktop.jpg)
+
+[Mobile Spielansicht](docs/screenshot-mobile.jpg)
+
 ## Spielen
 
 Dein Obstlieferwagen beschleunigt automatisch. Ziehe mit einem Finger seitlich auf der Strecke, halte die großen Lenktasten oder verwende Pfeiltasten / A und D. Die Tastatur steuert, wenn die Rennstrecke oder ihre Knöpfe fokussiert sind. Touch und Maus verwenden Pointer Events, ohne Gerätesensoren oder Berechtigungsdialoge.
