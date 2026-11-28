@@ -2,9 +2,9 @@
 
 **Ein Korb voll Glück. Eine Straße voller Sommer.** Ein eigenständiges, kostenloses Pseudo-3D-Arcade-Rennspiel von Mario & Aik für Handy, Tablet und Computer.
 
-- **[Jetzt spielen](https://obst-rallye.marioobst.workers.dev/)**
+- **[Jetzt spielen](https://obst.party/obst-rallye/)**
 - [Spieleübersicht auf obst.party](https://obst.party/)
-- [Quellen und Entstehung](https://obst-rallye.marioobst.workers.dev/quellen)
+- [Quellen und Entstehung](https://obst.party/obst-rallye/quellen)
 
 ![Obst-Rallye im Spiel](docs/screenshot-desktop.jpg)
 
@@ -37,7 +37,7 @@ npm run check
 npm run preview
 ```
 
-Vorschau: `http://127.0.0.1:8794/`. Nach Änderungen neu bauen und im Browser neu laden. Die Vorschau bildet die HTML-Routen und Sicherheitsheader nach.
+Vorschau: `http://127.0.0.1:8794/obst-rallye/`. Nach Änderungen neu bauen und im Browser neu laden. Die Vorschau bildet die HTML-Routen und Sicherheitsheader nach.
 
 | Datei | Aufgabe |
 | --- | --- |
@@ -59,7 +59,7 @@ Die Canvas-Auflösung ist auf höchstens 1,6 Gerätepixel pro CSS-Pixel begrenzt
 
 Keine Cookies, Anmeldung, Werbung, Analyse oder Besucherkennungen. Eine laufende Fahrt bleibt im Arbeitsspeicher. Die freiwillige Funktion „Bestzeiten auf diesem Gerät merken“ ist zunächst aus und verwendet ausschließlich `localStorage` mit dem Schlüssel `obst-rallye-records-v1`.
 
-Gespeichert werden Formatversion sowie beste Zeit, Obstkörbe, Zusammenstöße und Medaille je Strecke. Keine laufende Runde, Fahrerwahl, persönlichen Daten oder Eingabehistorie. Ausschalten oder Löschen entfernt den Eintrag. Bei blockiertem Speicher bleibt das Spiel benutzbar. Cloudflare verarbeitet unabhängig vom Spiel technisch notwendige Verbindungsdaten; Einzelheiten stehen im [Datenschutz](https://obst-rallye.marioobst.workers.dev/datenschutz).
+Gespeichert werden Formatversion sowie beste Zeit, Obstkörbe, Zusammenstöße und Medaille je Strecke. Keine laufende Runde, Fahrerwahl, persönlichen Daten oder Eingabehistorie. Ausschalten oder Löschen entfernt den Eintrag. Bei blockiertem Speicher bleibt das Spiel benutzbar. Cloudflare verarbeitet unabhängig vom Spiel technisch notwendige Verbindungsdaten; Einzelheiten stehen im [Datenschutz](https://obst.party/obst-rallye/datenschutz).
 
 Teilen auf allen Seiten: Bluesky, Facebook, Telegram, WhatsApp und X in alphabetischer Reihenfolge, dazu Link kopieren, E-Mail und das Geräte-Teilen-Menü. Nur Canonical-Adresse und Seitentitel werden vorbereitet. Es werden keine fremden Social-Skripte eingebettet. Jede Seite einschließlich 404 erhält eigene Metadaten und denselben statischen Footer.
 
@@ -89,3 +89,12 @@ Technische Anregung: [Jake Gordon: How to build a racing game](https://jakesgord
 Der eigene Code und die technische Dokumentation stehen unter [MIT](LICENSE). Künstlerische Rasterbilder, Namen, Figuren und Persönlichkeitsrechte sind gesondert behandelt: [ASSET-LICENSE.md](ASSET-LICENSE.md). Titelmotiv: integriertes Imagegen; vollständiger Prompt und Herkunft in [docs/ART.md](docs/ART.md). Mario-&-Aik-Bilder aus der eigenen Gartenwache-Serie wurden unverändert wiederverwendet. Das Titelmotiv ist eine Werbeillustration, kein Screenshot des Spiels.
 
 Dieses Repository dokumentiert Projekt, Quellen und Veröffentlichungsadresse, keine Besucher oder individuellen Fahrten. Andere Entwickler werden nicht automatisch angeschrieben.
+
+
+## Öffentliche Adressen seit 28. November 2026
+
+Die Spiele sind unter https://obst.party/obstfangen, https://obst.party/gartenwache, https://obst.party/fruchtfusion und https://obst.party/obst-rallye erreichbar. Auch Impressum, Datenschutz, Quellen, Bilder und Teilen-Adressen des jeweiligen Spiels liegen unter seinem Pfad.
+
+Der Worker `obst-party` ist der öffentliche Einstieg und ruft die drei eigenständigen Spiele über interne Cloudflare Service Bindings auf. Die Spiele behalten ihre eigenen Repositories und automatischen Workers Builds; Aktualisierungen benötigen keinen neuen Build der Spielhalle. Alle vier Wrangler-Konfigurationen setzen `workers_dev: false` und `preview_urls: false`. Es werden keine öffentlichen Ersatzadressen oder externen Proxy-Fetches verwendet.
+
+Spielstände verwenden denselben Ursprung obst.party und getrennte lokale Schlüssel je Spiel. Zuvor unter einer alten Worker-Adresse gespeicherte Daten werden durch den Ursprungswechsel nicht automatisch übertragen. Die Merken-Funktionen bleiben freiwillig. Ein neues Spiel erhält künftig ebenfalls einen obst.party-Pfad und einen ausschließlich intern erreichbaren Worker.
