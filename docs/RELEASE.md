@@ -34,3 +34,7 @@ Einzelspielerspiel mit festen Strecken, ohne Mehrspieler, serverseitige Bestenli
 Das öffentliche Repository wurde mit Cloudflare Workers Builds verbunden. Produktionsbranch `main`, Stammverzeichnis `/`, `npm run check` und `npx wrangler@4.169.0 deploy`. Bestehende GitHub-Installation und vorhandenes Build-Token wurden verwendet, keine neuen Zugangsdaten erstellt. Vorschau-Builds sind aus. Erster erfolgreicher Build: `338beac1-8b63-4ef2-8afc-3e70cda81ef6`, aktive Version `af7851cc`.
 
 Ein zusätzlicher Quellcode-Commit räumt im Pausen-/Zielbildschirm die letzte Fahrmeldung auf und setzt die Tempoanzeige im Ziel auf null. Seine automatische Veröffentlichung wird abschließend direkt im Workers-Dashboard bis zum terminalen Ergebnis geprüft. Die gemeinsame Navigation wurde auch in den drei bisherigen Repositories veröffentlicht. Die Dokumentation enthält keine individuellen Besucher oder fremde Spielsitzungen.
+
+## Spielnamen und fünftes Spiel – 28. November 2026
+
+Gemeinsamer Footer mit Obstgartenwache, Obst-Fusion, Obst-Rallye, Obstfangen! und OBST ’n PLOPP. Neue öffentliche Pfade werden vom obst-party-Worker bereitgestellt; bisherige Pfade leiten mit HTTP 308 weiter. Bestehende Spielregeln und Speicherkennungen bleiben unverändert. Tests und Veröffentlichungspaket wurden lokal mit npm run check geprüft. Neue Titelmotive sind separat samt Bildprompts dokumentiert.
