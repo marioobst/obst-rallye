@@ -98,3 +98,7 @@ Die Spiele sind unter https://obst.party/obstfangen, https://obst.party/gartenwa
 Der Worker `obst-party` ist der öffentliche Einstieg und ruft die drei eigenständigen Spiele über interne Cloudflare Service Bindings auf. Die Spiele behalten ihre eigenen Repositories und automatischen Workers Builds; Aktualisierungen benötigen keinen neuen Build der Spielhalle. Alle vier Wrangler-Konfigurationen setzen `workers_dev: false` und `preview_urls: false`. Es werden keine öffentlichen Ersatzadressen oder externen Proxy-Fetches verwendet.
 
 Spielstände verwenden denselben Ursprung obst.party und getrennte lokale Schlüssel je Spiel. Zuvor unter einer alten Worker-Adresse gespeicherte Daten werden durch den Ursprungswechsel nicht automatisch übertragen. Die Merken-Funktionen bleiben freiwillig. Ein neues Spiel erhält künftig ebenfalls einen obst.party-Pfad und einen ausschließlich intern erreichbaren Worker.
+
+## Gemeinsame Spielnamen und Navigation – 28. November 2026
+
+Der gemeinsame Footer und die Informationsseiten verwenden die Namen **Obstgartenwache**, **Obst-Fusion**, **Obst-Rallye**, **Obstfangen!** und **OBST ’n PLOPP**. Neue öffentliche Pfade: `/obstgartenwache`, `/obst-fusion`, `/obst-n-plopp`. Die alten Gartenwache-/Fruchtfusion-Adressen leitet der obst-party-Worker weiter. Das Rallye-Spiel und seine freiwillige Speicherung bleiben unverändert.
